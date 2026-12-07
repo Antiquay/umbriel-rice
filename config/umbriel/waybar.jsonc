@@ -1,0 +1,72 @@
+{
+  "modules-left": [
+    "custom/power",
+    "umbriel/workspaces",
+    "custom/background"
+  ],
+  "modules-right": [
+    "bluetooth",
+    "network",
+    "pulseaudio",
+    "clock"
+  ],
+  "custom/power": {
+    "format": " ",
+    "tooltip": false,
+    "on-click": "noctalia msg panel-toggle control-center"
+  },
+  "bluetooth": {
+    "format": " 󰂯 ",
+    "format-disabled": " 󰂲 ",
+    "format-connected": " 󰂱 ",
+    "on-click": "blueman-manager"
+  },
+  "network": {
+    "format-wifi": "  {essid}",
+    "format-ethernet": "  Ethernet",
+    "format-linked": "  Linked (No IP)",
+    "format-disconnected": "  Disconnected",
+    "tooltip": false
+  },
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": "  {volume}%",
+    "format-bluetooth": " {volume}%",
+    "format-bluetooth-muted": "  {volume}%",
+    "format-icons": {
+      "headphone": " ",
+      "headset": " ",
+      "default": [
+        " "
+      ]
+    },
+    "on-click": "pavucontrol"
+  },
+  "clock": {
+    "format": "{:%a %d/%m/%Y ~ %H:%M}",
+    "tooltip-format": "<span size='15000'><tt>{calendar}</tt></span>",
+    "calendar": {
+      "mode": "month",
+      "format": {
+        "months": "<span color='#F5C2E7'><b>{}</b></span>",
+        "weekdays": "<span color='#89B4FA'><b>{}</b></span>",
+        "days": "<span color='#CDD6F4'><b>{}</b></span>",
+        "today": "<span color='#F9E2AF'><b>{}</b></span>"
+      }
+    },
+    "on-click": "noctalia msg panel-toggle control-center calendar"
+  },
+  "umbriel/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true,
+    "format": "{name}",
+    "cursor": true
+  },
+  "expand-left": true,
+  "custom/background": {
+    "format": " ",
+    "expand": true,
+    "tooltip": false,
+    "on-double-click": "$HOME/.config/umbriel/waybar-background.py"
+  }
+}
