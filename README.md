@@ -1,1 +1,2 @@
-# umbriel-rice
+# Installaton
+launch .sh file
